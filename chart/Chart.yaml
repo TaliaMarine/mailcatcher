@@ -5,5 +5,10 @@ type: application
 version: 1.5.1
 appVersion: 1.5.1
 kubeVersion: '>=1.28.0-0'
+home: https://github.com/TaliaMarine/mailcatcher
 sources:
   - https://github.com/TaliaMarine/mailcatcher
+# Lets tools that read the pushed OCI chart (e.g. a dashboard looking for release notes) find the GitHub project, the
+# same way the images' org.opencontainers.image.source label does.
+annotations:
+  org.opencontainers.image.source: "https://github.com/TaliaMarine/mailcatcher"
