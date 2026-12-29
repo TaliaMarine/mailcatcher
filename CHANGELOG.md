@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/TaliaMarine/mailcatcher/compare/v1.5.0...v1.5.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* don't wipe all messages when RETENTION_DAYS is 0 or negative ([#10](https://github.com/TaliaMarine/mailcatcher/issues/10)) ([5bf2a57](https://github.com/TaliaMarine/mailcatcher/commit/5bf2a578963c58764a0432a4e4d0cbeb71b377cd))
+
 ## [1.5.0](https://github.com/TaliaMarine/mailcatcher/compare/v1.4.0...v1.5.0) (2026-11-19)
 
 
