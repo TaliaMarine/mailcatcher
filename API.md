@@ -205,7 +205,7 @@ WebSocket connection for real-time events. Requires OIDC session.
 | `HTTP_PORT` | `1080` | HTTP server port |
 | `SMTP_PORT` | `1025` | SMTP server port |
 | `DATABASE_PATH` | `mailcatcher.db` | SQLite database path |
-| `RETENTION_DAYS` | `100` | Days to retain messages |
+| `RETENTION_DAYS` | `100` | Days to retain messages (`<= 0` disables cleanup) |
 | `AUTH_DISABLED` | `false` | Disable all authentication |
 | `AUTH_TOKEN` | _(empty)_ | Bearer token for app-to-app API access |
 | `OIDC_ISSUER` | _(empty)_ | OIDC provider issuer URL |

@@ -23,6 +23,14 @@ func NewWorker(db *database.DB, retentionDays int, logger *slog.Logger) *Worker 
 }
 
 func (w *Worker) Start(ctx context.Context) {
+	if w.retentionDays <= 0 {
+		// A non-positive RETENTION_DAYS has no sane "keep forever" meaning as a
+		// cutoff (time.Now() or later), which would delete everything on the
+		// very first run instead. Treat it as "retention disabled".
+		w.logger.Info("retention worker disabled", "retention_days", w.retentionDays)
+		return
+	}
+
 	w.logger.Info("retention worker started", "retention_days", w.retentionDays)
 
 	// Run once at startup

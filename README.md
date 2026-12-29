@@ -35,7 +35,7 @@ All configuration is through environment variables.
 | `SMTP_TLS_PORT` | Implicit-TLS SMTP (SMTPS) port, `0` disables | `0` |
 | `HTTP_PORT` | HTTP listen port | `1080` |
 | `DATABASE_PATH` | SQLite database file | `mailcatcher.db` |
-| `RETENTION_DAYS` | Days to keep messages | `100` |
+| `RETENTION_DAYS` | Days to keep messages (`<= 0` disables cleanup) | `100` |
 | `AUTH_DISABLED` | Run without authentication (development only) | `false` |
 | `AUTH_TOKEN` | Static bearer token for app-to-app API access | — |
 | `BASE_URL` | Public URL, e.g. `https://mail.example.com` (required with OIDC) | — |
